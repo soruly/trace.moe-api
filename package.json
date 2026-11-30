@@ -23,23 +23,23 @@
     "test": "prettier --check \"**/*.*\""
   },
   "dependencies": {
-    "@zilliz/milvus2-sdk-node": "^3.0.6",
+    "@zilliz/milvus2-sdk-node": "^3.0.11",
     "aniep": "^0.6.0",
     "cors": "^2.8.6",
     "express": "^5.3.0",
-    "express-rate-limit": "^8.7.4",
+    "express-rate-limit": "^8.7.5",
     "ipaddr.js": "^2.5.0",
     "multer": "^2.5.0",
-    "nodemailer": "^10.5.0",
-    "postgres": "^4.1.1",
-    "sharp": "^0.35.5",
+    "nodemailer": "^10.6.1",
+    "postgres": "^4.2.0",
+    "sharp": "^0.35.6",
     "sqids": "^0.3.0",
     "trace.moe-id": "^2.0.0",
-    "undici": "^8.12.4"
+    "undici": "^8.14.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.78.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
     "prettier": "^3.10.1",
     "prettier-plugin-embed": "^0.8.2",
     "prettier-plugin-sql": "^0.20.0"
