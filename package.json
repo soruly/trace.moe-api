@@ -30,17 +30,17 @@
     "express-rate-limit": "^8.7.5",
     "ipaddr.js": "^2.5.0",
     "multer": "^2.5.0",
-    "nodemailer": "^10.6.1",
+    "nodemailer": "^10.6.3",
     "postgres": "^4.2.0",
     "sharp": "^0.35.6",
     "sqids": "^0.3.0",
     "trace.moe-id": "^2.0.0",
-    "undici": "^8.14.0"
+    "undici": "^8.14.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "oxfmt": "^0.80.0",
-    "prettier": "^3.10.1",
+    "oxfmt": "^0.81.0",
+    "prettier": "^3.10.2",
     "prettier-plugin-embed": "^0.8.2",
     "prettier-plugin-sql": "^0.20.0"
   },
