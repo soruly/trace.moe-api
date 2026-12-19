@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     ports:
       - ${DB_PORT}:5432
@@ -66,7 +66,7 @@ services:
 
   milvus:
     container_name: milvus-standalone
-    image: milvusdb/milvus:v3.0.5
+    image: milvusdb/milvus:v3.0.7
     restart: unless-stopped
     command: ["milvus", "run", "standalone"]
     security_opt:
